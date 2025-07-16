@@ -150,31 +150,31 @@ let mouseOverButton = -1
 // Função que carrega todos os arquivos que vamos precisar para rodar o código
 function preload() {
     // Carrrega a imagem com os sprites do sonic
-    sonicSpritesheet = loadImage("assets/sonic-spritesheet.png")
+    sonicSpritesheet = loadImage("public/sonic-spritesheet.png")
 
     // Carrega as logos que são exibidas no começo
-    logoImages.sega = loadImage("assets/sega.png")
-    logoImages.ufrn = loadImage("assets/ufrn.png")
-    logoImages.ect = loadImage("assets/ect.png")
-    logoImages.noyevel = loadImage("assets/noyevel-black.png")
+    logoImages.sega = loadImage("public/sega.png")
+    logoImages.ufrn = loadImage("public/ufrn.png")
+    logoImages.ect = loadImage("public/ect.png")
+    logoImages.noyevel = loadImage("public/noyevel-black.png")
 
     // Carrega a imagem do boss
-    bossImage = loadImage("assets/sigaa-logo.png")
+    bossImage = loadImage("public/sigaa-logo.png")
 
     // Carrega a imagem com os sprites do mario
-    marioSpritesheet = loadImage("assets/mario-spritesheet.png")
+    marioSpritesheet = loadImage("public/mario-spritesheet.png")
 
     // Carrega os sons que tem no jogo
-    segaAudio = loadSound("assets/sega.mp3")
-    menuMusic = loadSound("assets/menu.mp3")
-    gameplayMusic = loadSound("assets/fase.mp3")
-    jumpSound = loadSound("assets/jump.mp3")
-    coinSound = loadSound("assets/coin.mp3")
+    segaAudio = loadSound("public/sega.mp3")
+    menuMusic = loadSound("public/menu.mp3")
+    gameplayMusic = loadSound("public/fase.mp3")
+    jumpSound = loadSound("public/jump.mp3")
+    coinSound = loadSound("public/coin.mp3")
 
     // Aqui carrega apenas efeitos sonoros do boss
-    correctSound = loadSound("assets/correct.mp3")
-    incorrectSound = loadSound("assets/incorrect.mp3")
-    bossHitSound = loadSound("assets/bosshit.mp3")
+    correctSound = loadSound("public/correct.mp3")
+    incorrectSound = loadSound("public/incorrect.mp3")
+    bossHitSound = loadSound("public/bosshit.mp3")
 }
 
 const width = 1200 // Largura do jogo
@@ -1811,39 +1811,39 @@ function drawRing(x, y, rotation) {
     pop()
 }
 
-function drawSonic() {
-    push()
-    translate(sonicX - camera.x, sonicY - camera.y)
+// function drawSonic() {
+//     push()
+//     translate(sonicX - camera.x, sonicY - camera.y)
 
-    // Flashing effect when hit
-    if (isHit && frameCount % 10 < 5) {
-        tint(255, 100)
-    }
+//     // Flashing effect when hit
+//     if (isHit && frameCount % 10 < 5) {
+//         tint(255, 100)
+//     }
 
-    scale(spriteScale * sonicDirection, spriteScale)
+//     scale(spriteScale * sonicDirection, spriteScale)
 
-    if (sonicSpritesheet) {
-        const sprites = sonicSprites[currentAnimation]
-        if (sprites && sprites.length > 0) {
-            const currentSprite = sprites[floor(animationFrame) % sprites.length]
+//     if (sonicSpritesheet) {
+//         const sprites = sonicSprites[currentAnimation]
+//         if (sprites && sprites.length > 0) {
+//             const currentSprite = sprites[floor(animationFrame) % sprites.length]
 
-            // Draw sprite from spritesheet
-            image(
-                sonicSpritesheet,
-                -currentSprite.w / 2,
-                -currentSprite.h / 2,
-                currentSprite.w,
-                currentSprite.h,
-                currentSprite.x,
-                currentSprite.y,
-                currentSprite.w,
-                currentSprite.h,
-            )
-        }
-    }
-    noTint()
-    pop()
-}
+//             // Draw sprite from spritesheet
+//             image(
+//                 sonicSpritesheet,
+//                 -currentSprite.w / 2,
+//                 -currentSprite.h / 2,
+//                 currentSprite.w,
+//                 currentSprite.h,
+//                 currentSprite.x,
+//                 currentSprite.y,
+//                 currentSprite.w,
+//                 currentSprite.h,
+//             )
+//         }
+//     }
+//     noTint()
+//     pop()
+// }
 
 function drawEnemies() {
     push()
