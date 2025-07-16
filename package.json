@@ -1,0 +1,17 @@
+{
+  "name": "sonic_p5",
+  "version": "1.0.0",
+  "description": "<h1 align=\"center\">🦔 Sonic Rush P5</h1>",
+  "main": "worker.js",
+  "scripts": {
+    "build": "vite build",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["portfolio", "cloudflare-workers", "static-site", "html", "css", "javascript", "assets", "deploy", "serverless", "edge-computing", "web-development", "frontend", "worker", "wrangler", "github-actions", "automation"],
+  "author": "andrelucaas",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^7.0.4",
+    "wrangler": "^4.24.4"
+  }
+}

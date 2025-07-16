@@ -1,0 +1,7 @@
+name = "andre-sonic-p5"
+main = "worker.js"
+compatibility_date = "2025-03-25"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
