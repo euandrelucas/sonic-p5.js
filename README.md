@@ -1,4 +1,4 @@
-<h1 align="center">🦔 Sonic Rush P5</h1>
+<h1 align="center">🦔 Sonic Velocity P5</h1>
 
 <p align="center">
   Um jogo clássico do Sonic reimaginado em p5.js como projeto acadêmico.
@@ -15,7 +15,7 @@
 
 ## 💡 Sobre o Projeto
 
-**Sonic Rush P5** é um jogo inspirado na icônica franquia Sonic The Hedgehog, desenvolvido como projeto da faculdade.  
+**Sonic Velocity P5** é um jogo inspirado na icônica franquia Sonic The Hedgehog, desenvolvido como projeto da faculdade.  
 Criado com **p5.js**, explora conceitos de programação gráfica, sprites, colisões e física básica em jogos 2D.
 
 > Um desafio técnico e criativo para recriar a sensação de velocidade e nostalgia do ouriço azul!
@@ -46,10 +46,8 @@ Criado com **p5.js**, explora conceitos de programação gráfica, sprites, coli
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/andrelucaas/sonic-rush-p5/assets/demo-screenshot.png" width="500" alt="Sonic Rush P5 Screenshot">
+  <img src="https://github.com/andrelucaas/sonic-p5.js/github-assets/menu-game.png" width="500" alt="Sonic Velocity P5 Screenshot">
 </p>
-
-*(Substitua o link acima pelo caminho real do seu screenshot no repositório)*
 
 ---
 
@@ -58,7 +56,7 @@ Criado com **p5.js**, explora conceitos de programação gráfica, sprites, coli
 Clone o repositório:
 
 ```bash
-git clone https://github.com/andrelucaas/sonic-rush-p5.git
+git clone https://github.com/andrelucaas/sonic-p5.js.git
 ````
 
 Abra o arquivo `index.html` no navegador ou utilize uma extensão de servidor local como Live Server.
