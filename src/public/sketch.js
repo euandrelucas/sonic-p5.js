@@ -151,31 +151,31 @@ let mouseOverButton = -1
 // Função que carrega todos os arquivos que vamos precisar para rodar o código
 function preload() {
     // Carrrega a imagem com os sprites do sonic
-    sonicSpritesheet = loadImage("public/sonic-spritesheet.png")
+    sonicSpritesheet = loadImage("sonic-spritesheet.png")
 
     // Carrega as logos que são exibidas no começo
-    logoImages.sega = loadImage("public/sega.png")
-    logoImages.ufrn = loadImage("public/ufrn.png")
-    logoImages.ect = loadImage("public/ect.png")
-    logoImages.noyevel = loadImage("public/noyevel-black.png")
+    logoImages.sega = loadImage("sega.png")
+    logoImages.ufrn = loadImage("ufrn.png")
+    logoImages.ect = loadImage("ect.png")
+    logoImages.noyevel = loadImage("noyevel-black.png")
 
     // Carrega a imagem do boss
-    bossImage = loadImage("public/sigaa-logo.png")
+    bossImage = loadImage("sigaa-logo.png")
 
     // Carrega a imagem com os sprites do mario
-    marioSpritesheet = loadImage("public/mario-spritesheet.png")
+    marioSpritesheet = loadImage("mario-spritesheet.png")
 
     // Carrega os sons que tem no jogo
-    segaAudio = loadSound("public/sega.mp3")
-    menuMusic = loadSound("public/menu.mp3")
-    gameplayMusic = loadSound("public/fase.mp3")
-    jumpSound = loadSound("public/jump.mp3")
-    coinSound = loadSound("public/coin.mp3")
+    segaAudio = loadSound("sega.mp3")
+    menuMusic = loadSound("menu.mp3")
+    gameplayMusic = loadSound("fase.mp3")
+    jumpSound = loadSound("jump.mp3")
+    coinSound = loadSound("coin.mp3")
 
     // Aqui carrega apenas efeitos sonoros do boss
-    correctSound = loadSound("public/correct.mp3")
-    incorrectSound = loadSound("public/incorrect.mp3")
-    bossHitSound = loadSound("public/bosshit.mp3")
+    correctSound = loadSound("correct.mp3")
+    incorrectSound = loadSound("incorrect.mp3")
+    bossHitSound = loadSound("bosshit.mp3")
 }
 
 const width = 1200 // Largura do jogo
