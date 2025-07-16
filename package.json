@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "<h1 align=\"center\">🦔 Sonic Rush P5</h1>",
   "main": "worker.js",
+  "type": "module",
   "scripts": {
     "build": "vite build",
     "deploy": "wrangler deploy"
