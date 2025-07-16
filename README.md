@@ -46,7 +46,7 @@ Criado com **p5.js**, explora conceitos de programação gráfica, sprites, coli
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/andrelucaas/sonic-p5.js/github-assets/menu-game.png" width="500" alt="Sonic Velocity P5 Screenshot">
+  <img src="https://github.com/andrelucaas/sonic-p5.js/blob/main/github-assets/menu-game.png?raw=true" width="500" alt="Sonic Velocity P5 Screenshot">
 </p>
 
 ---
