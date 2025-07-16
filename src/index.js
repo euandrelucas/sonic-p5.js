@@ -1,1 +1,1 @@
-import './sketch.js';
+import './public/sketch.js';
