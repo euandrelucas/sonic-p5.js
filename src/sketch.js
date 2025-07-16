@@ -1,3 +1,4 @@
+console.log("sketch.js carregado via Vite!");
 /*
 ===========================================================
                  SONIC-STYLE GAME - UFRN / ECT
