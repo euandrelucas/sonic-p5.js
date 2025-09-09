@@ -12,7 +12,7 @@
   "author": "andrelucaas",
   "license": "MIT",
   "devDependencies": {
-    "vite": "^7.0.4",
+    "vite": "^7.0.7",
     "wrangler": "^4.24.4"
   }
 }
